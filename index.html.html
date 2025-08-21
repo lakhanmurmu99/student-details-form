@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Detail Form</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-500 to-indigo-600 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white p-8 rounded-2xl shadow-2xl w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center text-indigo-600 mb-6">📘 Student Details Form</h2>
+    
+    <form name="student-form" method="POST" data-netlify="true" class="space-y-4">
+      
+      <!-- Student Name -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">Student Name</label>
+        <input type="text" name="student_name" required
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 outline-none">
+      </div>
+      
+      <!-- Father Name -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">Father's Name</label>
+        <input type="text" name="father_name" required
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 outline-none">
+      </div>
+      
+      <!-- Mother Name -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">Mother's Name</label>
+        <input type="text" name="mother_name" required
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 outline-none">
+      </div>
+      
+      <!-- Phone Number -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">Phone Number</label>
+        <input type="tel" name="phone_number" required
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 outline-none">
+      </div>
+      
+      <!-- Submit Button -->
+      <div class="text-center">
+        <button type="submit"
+          class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition duration-300 shadow-md">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
